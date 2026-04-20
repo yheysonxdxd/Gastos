@@ -78,7 +78,7 @@ class _RegistroScreenState extends State<RegistroScreen> {
                 child: Text("Guardar"),
                 onPressed: () {
                   if (_formKey.currentState!.validate()) {
-                    final gasto = Gasto(
+                    final gasto = Gas to(
                       nombre: nombre,
                       monto: double.parse(monto),
                       categoria: categoria,
